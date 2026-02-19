@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/graphml">
+  <key id="node_type" for="node" attr.name="node_type" attr.type="string"/>
+  <key id="suspicion_score" for="node" attr.name="suspicion_score" attr.type="double"/>
+  <key id="ring_id" for="node" attr.name="ring_id" attr.type="string"/>
+
+  <graph id="G" edgedefault="directed">
+    <node id="ACC_001">
+      <data key="node_type">origin</data>
+      <data key="suspicion_score">90</data>
+      <data key="ring_id">RING_001</data>
+    </node>
+    <node id="ACC_002">
+      <data key="node_type">mule</data>
+      <data key="suspicion_score">60</data>
+      <data key="ring_id">RING_001</data>
+    </node>
+    <node id="ACC_003">
+      <data key="node_type">aggregator</data>
+      <data key="suspicion_score">95</data>
+      <data key="ring_id">RING_001</data>
+    </node>
+    <node id="ACC_004">
+      <data key="node_type">normal</data>
+      <data key="suspicion_score">5</data>
+    </node>
+    <node id="ACC_005">
+      <data key="node_type">mule</data>
+      <data key="suspicion_score">70</data>
+      <data key="ring_id">RING_002</data>
+    </node>
+
+    <edge source="ACC_001" target="ACC_002"/>
+    <edge source="ACC_002" target="ACC_003"/>
+    <edge source="ACC_003" target="ACC_001"/>
+    <edge source="ACC_001" target="ACC_004"/>
+    <edge source="ACC_004" target="ACC_005"/>
+    <edge source="ACC_005" target="ACC_003"/>
+  </graph>
+</graphml>  
