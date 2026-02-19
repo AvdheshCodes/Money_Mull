@@ -1,0 +1,44 @@
+{
+  "hash": "90c75b00",
+  "configHash": "d34cb525",
+  "lockfileHash": "bceeba72",
+  "browserHash": "eef06e6b",
+  "optimized": {
+    "cytoscape-dagre": {
+      "src": "../../node_modules/cytoscape-dagre/cytoscape-dagre.js",
+      "file": "cytoscape-dagre.js",
+      "fileHash": "0aed7ec4",
+      "needsInterop": true
+    },
+    "cytoscape": {
+      "src": "../../node_modules/cytoscape/dist/cytoscape.esm.mjs",
+      "file": "cytoscape.js",
+      "fileHash": "93d364a3",
+      "needsInterop": false
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "9ba3ac48",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "691bacc8",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "b735f133",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk--pCwnCzo": {
+      "file": "chunk--pCwnCzo.js",
+      "isDynamicEntry": false
+    }
+  }
+}
