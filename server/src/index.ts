@@ -15,7 +15,11 @@ import { buildGraphML } from './exporters/graphmlExporter'
 const app    = express()
 const upload = multer({ storage: multer.memoryStorage() })
 
-app.use(cors())
+app.use(cors({
+  origin: '*',
+  methods: ['GET', 'POST', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization'],
+}))
 app.use(express.json())
 
 // ── Health check ──────────────────────────────────────────────────────────────

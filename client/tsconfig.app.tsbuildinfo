@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/cytoscape-dagre.d.ts","./src/main.tsx","./src/vite-env.d.ts","./src/components/graphvisualization/graphviewer.tsx","./src/types/graphtypes.ts","./src/utils/parsegraphml.ts"],"version":"5.9.3"}

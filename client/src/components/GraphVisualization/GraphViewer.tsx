@@ -132,7 +132,7 @@ const GraphViewer = memo(function GraphViewer({ data }: GraphViewerProps) {
     if (!cyRef.current) return
     const layout = cyRef.current.layout(buildLayout(name, isLargeGraph))
     layout.run()
-    cyRef.current.once('layoutstop', () => {
+    cyRef.current.one('layoutstop', () => {
       cyRef.current?.fit(undefined, 60)
       cyRef.current?.center()
     })
@@ -333,8 +333,6 @@ const GraphViewer = memo(function GraphViewer({ data }: GraphViewerProps) {
             'label': 'data(label)',
             'color': '#fff', 'font-size': '11px', 'font-weight': 'bold',
             'text-valign': 'center', 'text-halign': 'center',
-            'shadow-blur': 20, 'shadow-color': '#E74C3C',
-            'shadow-opacity': 0.8, 'shadow-offset-x': 0, 'shadow-offset-y': 0,
           },
         },
         {
